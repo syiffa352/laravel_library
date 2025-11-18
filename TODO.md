@@ -1,0 +1,2 @@
+- [x] Remove emojis from resources/views/auth/login.blade.php
+- [x] Remove emojis from resources/views/auth/register.blade.php

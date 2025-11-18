@@ -1,7 +1,7 @@
 @include("template.header")
 
         <div class="container shadow mt-4 p-4">
-            <h1>Book List</h1>
+            <h1>Book Management</h1>
             @if (session("success"))
                 <div class="alert alert-success">
                     {{ session("success") }}
